@@ -1,26 +1,15 @@
-local plugins = {
-  -- Core
-  { import = 'plugins.core.lsp' },
-  { import = 'plugins.core.treesitter' },
+vim.pack.add({
+  -- Wakatime
+  'https://github.com/wakatime/vim-wakatime',
+  -- Themes
+  'https://github.com/Aejkatappaja/cendre',
+  -- highlight colors
+  'https://github.com/brenoprata10/nvim-highlight-colors',
+})
 
-  -- Editing
-  { import = 'plugins.editing.completion' },
-  { import = 'plugins.editing.conform' },
-  { import = 'plugins.editing.git' },
-  { import = 'plugins.editing.lint' },
-
-  -- Navigation
-  { import = 'plugins.navigation.telescope' },
-  { import = 'plugins.navigation.neotree' },
-
-  -- UI
-  { import = 'plugins.ui.colorsheme' },
-  { import = 'plugins.ui.highlight-colors' },
-  { import = 'plugins.ui.statusline' },
-  { import = 'plugins.ui.bufferline' },
-
-  -- Misc
-  { import = 'plugins.misc.wakatime' },
-}
-
-return plugins
+require('plugins.finder')
+require('plugins.lsp')
+require('plugins.completion')
+require('plugins.git')
+require('plugins.lualine')
+require('nvim-highlight-colors').setup({})
