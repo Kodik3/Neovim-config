@@ -21,7 +21,7 @@ map('c', '<C-v>', '<C-r>+', { desc = 'Paste in command line' })
 
 -- File editing
 map('n', '<C-a>', 'ggVG', { desc = 'Select all' })
-map('n', { '<C-s>', '<leader>w' }, '<cmd>write<CR>', { desc = 'Save file' })
+map('n', '<C-s>', '<cmd>write<CR>', { desc = 'Save file' })
 
 -- Tabs
 map('n', 'te', '<cmd>tabedit<CR>', { desc = 'New tab' })
